@@ -34,8 +34,15 @@
 - A logged in user can join a user group.
 - Workout groups will be a leaderboard of workouts completed and liked workouts.
 
+## 7. User Profile
+- A users profile will show recently completed workouts.
+- A users profile will show liked workouts.
+- A users profile will show what "level" they are currently in based on workouts completed.
+- A users profile will show rank in current groups.
+- A users profile will have "progress photos".
 
-## 7. BONUS 
+
+## 8. BONUS 
 - 1/4 workouts will be a liked workout from another user
 - instead of showing text play random audio files for each move
 - multiple coaches 
