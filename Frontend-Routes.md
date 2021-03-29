@@ -29,6 +29,9 @@
 ## `/workout`
 - display a users workout
 
+## `/workout/group/:id`
+- display a workout for all users in the group (anyone within the group can join while running)
+
 ## `/leaderboard`
 - overall app leaderboard
 
