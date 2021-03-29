@@ -15,6 +15,7 @@
 - Logged in users can save a workout once completed to a favorite list.
 - Logged in users can delete workouts from their favorites. 
 - Users can view total workouts completed.
+- Workouts will be considered completed once 75% or more is done.
 - Workouts will be dynamically created.
 - Workouts will show a round timer.
 - Users can play music during a workout (maybe Spotify integration)
