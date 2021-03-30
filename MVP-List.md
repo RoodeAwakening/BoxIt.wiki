@@ -16,28 +16,27 @@
 - Logged in users can delete workouts from their favorites. 
 - Users can view total workouts completed.
 - Workouts will be considered completed once 75% or more is done.
-- Workouts will be dynamically created.
+- Workouts will be dynamically created. (BONUS)
 - Workouts will show a round timer.
-- Users can play music during a workout (maybe Spotify integration)
+- Users can play music during a workout (maybe Spotify integration)  (BONUS)
 
-## 4. Likes
-- Logged in users can like workouts.
-- Logged in users can remove their like from a workout.
-- Images will have a total tally of likes
-
-## 5. Commenting on Workouts
-- Logged in users can comment on any of their workouts.
-- Logged in users can delete their comments.
+## 4. Favorites
+- Logged in users can favorite workouts.
+- Logged in users can remove their a workout from their favorites.
+- workouts will have a total tally of favs.
 
 
-## 6. Workout Groups
+## 5. Workout Groups
 - A logged in user can create a user group.
 - A logged in user can join a user group.
 - Workout groups will be a leaderboard of workouts completed and liked workouts.
 
+## 5. Workout Groups Comments
+- A member of a group can add / delete comments on the group page.
+
 ## 7. User Profile
 - A users profile will show recently completed workouts.
-- A users profile will show liked workouts.
+- A users profile will show favorited workouts.
 - A users profile will show what "level" they are currently in based on workouts completed.
 - A users profile will show rank in current groups.
 - A users profile will have "progress photos".
