@@ -36,7 +36,7 @@
 - individual group page
 
 
-## `/actionShots`
+## `/action_shots`
 - all of the action shots by every user
 
 
