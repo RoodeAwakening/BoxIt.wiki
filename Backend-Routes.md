@@ -70,12 +70,6 @@
         - Get a specific progress photo
     - `DELETE`
         - Delete a specific progress photo
-### user_group_routes
-- **`/progress_photos`**
-    - `GET`
-        - Get all of the progress photos
-    - `POST`
-        - Create an progress photo
 ### workout_routes
 - **`/workouts`**
     - `GET`
