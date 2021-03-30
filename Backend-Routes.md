@@ -82,9 +82,7 @@
         - Get all of the workouts for a given user
     - `POST`
         - Add a workout to a users workout table
-- **`/workouts/my_workouts/<int:id>`**
-    - `GET`
-        - Get given workout for a user by id
+
 
 
 
