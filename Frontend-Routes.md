@@ -20,21 +20,28 @@
 ## `/users/:id`
 - User profile page
 
+## `/users/:id/progress`
+- All of the users progress photos
 
 
+## `/workout/:id`
+- display a users workout
 
-## `/group_challenge`
+
+## `/groups`
 - view all groups
 - ability to create a new group
 
-## `/workout`
-- display a users workout
+## `/groups/:id`
+- individual group page
 
-## `/workout/group/:id`
-- display a workout for all users in the group (anyone within the group can join while running)
+
+## `/actionShots`
+- all of the action shots by every user
+
 
 ## `/leaderboard`
 - overall app leaderboard
 
-## `/leaderboard/group_challenge/:id`
+## `/leaderboard/groups/:id`
 - individual leaderboard for a group
