@@ -1,1 +1,17 @@
-PLACE HOLDER
+## `/api`
+- **`/users`**
+    - `GET`
+        - Get a list of users
+    - `POST`
+        - Create a new user
+- **`/users/:id`**
+    - `GET`
+        - Get details for a given user
+            - Avatar
+            - Display name
+            - Follows/Followers
+            - Posts
+    - `PATCH`
+        - Update a given user's information *\*Must be logged in as user\**
+    - `DELETE`
+        - Delete a given user *\*Must be logged in as user\**
