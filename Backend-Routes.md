@@ -82,7 +82,9 @@
         - Get all of the workouts for a given user
     - `POST`
         - Add a workout to a users workout table
-
+- **`/workouts/user_workouts/completed`**
+    - `GET`
+        - Get the total number of workouts completed by all users
 
 
 
