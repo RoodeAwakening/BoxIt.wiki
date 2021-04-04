@@ -86,6 +86,13 @@
     - `GET`
         - Get the total number of workouts completed by all users
 
+- **`/workouts/user_workouts/completed/<int:id>`**
+    - `GET`
+        - Get the total number of workouts completed a single user
+    - `POST`
+        - Update the workouts completed by a single user
+
+
 
 
 
