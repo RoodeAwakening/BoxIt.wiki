@@ -86,10 +86,10 @@
     - `GET`
         - Get the total number of workouts completed by all users
 
-- **`/workouts/user_workouts/completed/<int:id>`**
+- **`/workouts/user_workouts/completed/user`**
     - `GET`
         - Get the total number of workouts completed a single user
-    - `POST`
+    - `PATCH`
         - Update the workouts completed by a single user
 
 
