@@ -40,6 +40,14 @@
         - Returns comments for a given groups
     - `POST`
         - Creates a comment for a given group
+- **`/groups/user_group`**
+    - `GET`
+        - Returns current users groups
+    - `POST`
+        - Add a group to current user groups
+    - `DELETE`
+        - Removes group from current users groups
+
 ### comment_routes
 - **`/comments/<int:id>`**
     - `GET`
