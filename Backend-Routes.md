@@ -45,8 +45,11 @@
         - Returns current users groups
     - `POST`
         - Add a group to current user groups
+- **`/groups/user_group/<int:id>`**
+    - `GET`
+        - Returns single user group
     - `DELETE`
-        - Removes group from current users groups
+        - Removes single user group
 
 ### comment_routes
 - **`/comments/<int:id>`**
