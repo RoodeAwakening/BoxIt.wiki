@@ -85,6 +85,8 @@
 - **`/workouts`**
     - `GET`
         - Get all of the workouts
+    - `POST`
+        - Add a workout.
 - **`/workouts/<int:id>`**
     - `GET`
         - Get a workout by id
