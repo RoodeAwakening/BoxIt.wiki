@@ -23,7 +23,7 @@
     - `GET`
         - Returns unauthorized JSON when flask-login authentication fails
 ### group_routes
-- **`/groups`**
+- **`/groups/`**
     - `GET`
         - Get all of the groups
     - `POST`
@@ -60,7 +60,7 @@
     - `DELETE`
         - Delete a given comment
 ### action_shot_routes
-- **`/action_shots`**
+- **`/action_shots/`**
     - `GET`
         - Get all of the action_shots
     - `POST`
@@ -71,7 +71,7 @@
     - `DELETE`
         - Delete a specific action shot
 ### progress_photo_routes
-- **`/progress_photos`**
+- **`/progress_photos/`**
     - `GET`
         - Get all of the progress photos
     - `POST`
@@ -82,7 +82,7 @@
     - `DELETE`
         - Delete a specific progress photo
 ### workout_routes
-- **`/workouts`**
+- **`/workouts/`**
     - `GET`
         - Get all of the workouts
     - `POST`
