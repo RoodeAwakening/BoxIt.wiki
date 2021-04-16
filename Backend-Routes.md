@@ -45,6 +45,8 @@
         - Returns current users groups
     - `POST`
         - Add a group to current user groups
+    - `DELETE`
+        - Removes a group from current user groups
 - **`/groups/user_group/<int:id>`**
     - `GET`
         - Returns single user group
